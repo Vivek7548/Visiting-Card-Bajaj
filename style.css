@@ -1,0 +1,234 @@
+/* --- Global Resets & Base Styles --- */
+.frame-2,
+.frame-2 * {
+  box-sizing: border-box;
+}
+
+a,
+button,
+input,
+select,
+h1,
+h2,
+h3,
+h4,
+h5,
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+  text-decoration: none;
+  background: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+menu,
+ol,
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Main Container --- */
+.frame-2 {
+  background: #ffffff;
+  height: 1433px;
+  position: relative;
+  overflow: hidden;
+  width: 1373px;
+  margin: 0 auto;
+}
+
+/* --- Front Card Section --- */
+.figma-design-v-card-2025-page-0001-jpg {
+  background: rgba(0, 0, 0, 0);
+  width: 1087px;
+  height: 638px;
+  position: absolute;
+  left: 143px;
+  top: 52px;
+  box-shadow: var(--m3-elevation-light-2-box-shadow,
+      0px 2px 6px 2px rgba(0, 0, 0, 0.15),
+      0px 1px 2px 0px rgba(0, 0, 0, 0.3));
+  overflow: hidden;
+}
+
+.root {
+  background: #ffffff;
+  height: 638px;
+  position: absolute;
+  right: 0px;
+  left: 0px;
+  top: 0px;
+}
+
+.bajaj-life-logo {
+  width: 600px;
+  height: 500px;
+  position: absolute;
+  left: -39px;
+  top: 205px;
+  object-fit: contain;
+}
+
+.groups {
+  background: rgba(0, 0, 0, 0);
+  width: 1087px;
+  height: 355px;
+  position: absolute;
+  right: 0px;
+  bottom: 283px;
+}
+
+/* --- Front: Designation Text --- */
+.chief-distributi {
+  color: #333333;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 27px;
+  font-weight: 400;
+  position: absolute;
+  right: 386px;
+  bottom: 199px;
+  width: 620px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* --- Front: Name Text --- */
+.dheeraj-sehgal {
+  color: #000000;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  right: 705px;
+  bottom: 243px;
+  width: 300px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  letter-spacing: -0.5px;
+}
+
+/* --- Back Card Section --- */
+.frame {
+  background: rgba(0, 0, 0, 0);
+  width: 1087px;
+  height: 638px;
+  position: absolute;
+  left: 143px;
+  top: 767px;
+  overflow: hidden;
+}
+
+.root2 {
+  background: #005bac;
+  height: 638px;
+  position: absolute;
+  right: 0px;
+  left: 0px;
+  top: 0px;
+}
+
+.bajaj-life-logo-2025 {
+  width: 360px;
+  height: 220px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 47px;
+  object-fit: contain;
+}
+
+/* --- Back: Address Text --- */
+._1st-floor-rusto {
+  color: #c2dfee;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 28px;
+  line-height: 35.56px;
+  font-weight: 400;
+  position: absolute;
+  right: 52px;
+  bottom: 53px;
+  width: 977px;
+  height: 74px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Back: Formerly Known Text --- */
+.formerly-known {
+  color: #b0d6eb;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  right: 213px;
+  bottom: 141px;
+  width: 655px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* --- Back: Company Name --- */
+.bajaj-life-insur {
+  color: #deeef5;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+  position: absolute;
+  right: 296px;
+  bottom: 170px;
+  width: 487px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* --- Back: Board Number --- */
+.board-912262338 {
+  color: #c5e1f0;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 29px;
+  font-weight: 400;
+  position: absolute;
+  right: 374px;
+  bottom: 224px;
+  width: 338px;
+  height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* --- Back: Email & Mobile --- */
+.email-dheeraj-se {
+  color: #c0deee;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  line-height: 39.77px;
+  font-weight: 400;
+  position: absolute;
+  right: 244px;
+  bottom: 269px;
+  width: 598px;
+  height: 83px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
